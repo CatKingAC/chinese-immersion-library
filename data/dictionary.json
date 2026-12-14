@@ -649,5 +649,61 @@
     ],
     "login": "none",
     "notes": "The checker uses AI and has usage limits. Practice exercises mainly use simplified characters."
+  },
+  {
+    "id": "chinese-webnovel-glossary",
+    "name": "Chinese–English Cultivation, Xianxia and Wuxia Web Novel Glossary",
+    "url": "https://github.com/novelsail/chinese-webnovel-glossary",
+    "description": "Open dataset (MIT) of 663 Chinese web novel terms from cultivation, xianxia and wuxia fiction, with characters, pinyin and a one-sentence English meaning, as JSON and CSV.",
+    "category": "dictionary",
+    "type": "website",
+    "tags": [
+      "glossary",
+      "web-novels",
+      "xianxia",
+      "open-data"
+    ],
+    "level": [
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "dialect": "mandarin",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none"
   }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ]
