@@ -376,5 +376,33 @@
       "web"
     ],
     "login": "partial"
+  },
+  {
+    "id": "hskbase",
+    "name": "HSKBase",
+    "url": "https://hskbase.com/",
+    "description": "HSK 2.0 and HSK 3.0 practice tests, vocabulary and grammar by level, including free written and speaking samples where you hear the prompts, record answers and play them back.",
+    "category": "exam",
+    "type": "website",
+    "tags": [
+      "hsk",
+      "mock-tests",
+      "speaking"
+    ],
+    "level": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "language": "zh+en",
+    "pricing": "freemium",
+    "platforms": [
+      "web"
+    ],
+    "login": "partial",
+    "notes": "Free samples open without sign-in; the full mock test library needs a Pro plan."
   }
 ]
