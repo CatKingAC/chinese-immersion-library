@@ -730,5 +730,30 @@
     ],
     "login": "none",
     "notes": "Android 11+ and internet required. Captions can lag or contain recognition errors. Free with rewarded ads and optional in-app purchases."
+  },
+  {
+    "id": "hanziorder",
+    "name": "HanziOrder",
+    "url": "https://hanziorder.com/",
+    "description": "Stroke-order animations and guided tracing with pinyin and English meanings, plus printable handwriting worksheets. Lessons cover 81 starter characters; stroke-order search covers about 9,500.",
+    "category": "dictionary",
+    "type": "website",
+    "tags": [
+      "stroke-order",
+      "handwriting",
+      "worksheets"
+    ],
+    "level": [
+      "beginner"
+    ],
+    "for_learners": true,
+    "script": "both",
+    "region": "global",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none"
   }
 ]
