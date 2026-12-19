@@ -703,5 +703,32 @@
       "web"
     ],
     "login": "none"
+  },
+  {
+    "id": "livebridge",
+    "name": "LiveBridge",
+    "url": "https://play.google.com/store/apps/details?id=local.livebridge.free",
+    "description": "Android app that shows recognized Mandarin speech and a translation over videos and livestreams in other apps, so you can check a phrase or name you just heard.",
+    "category": "dictionary",
+    "type": "app",
+    "tags": [
+      "captions",
+      "translation",
+      "listening"
+    ],
+    "level": [
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": false,
+    "script": "simplified",
+    "region": "global",
+    "language": "zh+en",
+    "pricing": "freemium",
+    "platforms": [
+      "android"
+    ],
+    "login": "none",
+    "notes": "Android 11+ and internet required. Captions can lag or contain recognition errors. Free with rewarded ads and optional in-app purchases."
   }
 ]
