@@ -404,5 +404,34 @@
     ],
     "login": "partial",
     "notes": "Free samples open without sign-in; the full mock test library needs a Pro plan."
+  },
+  {
+    "id": "hsk-exam-guide-tone-practice",
+    "name": "HSK Exam Guide: Tone Practice",
+    "url": "https://hsktestguide.com/tone-gate/",
+    "description": "Free Mandarin tone practice with 120 short prompts from single syllables to sentences, model audio, target pitch contours and live microphone feedback on your tones.",
+    "category": "exam",
+    "type": "website",
+    "tags": [
+      "tones",
+      "pronunciation",
+      "speaking",
+      "hsk"
+    ],
+    "level": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none",
+    "notes": "HSK level tags are the site's own groupings, not official HSK content. Needs microphone access."
   }
 ]
