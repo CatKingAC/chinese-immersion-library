@@ -8,8 +8,8 @@
   "web_icon": "book-a",
   "description": "Dictionaries, translators, stroke order and sentence tools."
  },
- "data_version": "01365b7f5f1a",
- "count": 24,
+ "data_version": "2e41b14e744b",
+ "count": 25,
  "resources": [
   {
    "id": "arch-chinese",
@@ -139,6 +139,35 @@
    "pricing": "free",
    "tags": [
     "classical"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false
+  },
+  {
+   "id": "chinese-webnovel-glossary",
+   "name": "Chinese–English Cultivation, Xianxia and Wuxia Web Novel Glossary",
+   "url": "https://github.com/novelsail/chinese-webnovel-glossary",
+   "description": "Open dataset (MIT) of 663 Chinese web novel terms from cultivation, xianxia and wuxia fiction, with characters, pinyin and a one-sentence English meaning, as JSON and CSV.",
+   "category": "dictionary",
+   "type": "website",
+   "level": [
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "glossary",
+    "open-data",
+    "web-novels",
+    "xianxia"
    ],
    "for_learners": true,
    "dialect": "mandarin",

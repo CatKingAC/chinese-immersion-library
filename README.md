@@ -19,7 +19,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/headphones.svg" width="14" height="14" alt=""> [Learn Chinese: Podcasts](#learn-chinese-podcasts) · 53
   - <img src="assets/icons/book-open.svg" width="14" height="14" alt=""> [Graded Reading](#graded-reading) · 23
   - <img src="assets/icons/graduation-cap.svg" width="14" height="14" alt=""> [Courses & Grammar](#courses--grammar) · 24
-  - <img src="assets/icons/book-a.svg" width="14" height="14" alt=""> [Dictionaries & Tools](#dictionaries--tools) · 24
+  - <img src="assets/icons/book-a.svg" width="14" height="14" alt=""> [Dictionaries & Tools](#dictionaries--tools) · 25
   - <img src="assets/icons/smartphone.svg" width="14" height="14" alt=""> [Learning Apps](#learning-apps) · 18
   - <img src="assets/icons/badge-check.svg" width="14" height="14" alt=""> [HSK & TOCFL](#hsk--tocfl) · 13
   - <img src="assets/icons/users.svg" width="14" height="14" alt=""> [Tutors & Community](#tutors--community) · 9
@@ -54,7 +54,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/mic.svg" width="14" height="14" alt=""> [Chinese Podcasts](#chinese-podcasts) · 36
   - <img src="assets/icons/radio.svg" width="14" height="14" alt=""> [Radio & Audiobooks](#radio--audiobooks) · 10
 
-**773 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
+**774 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
 
 ## Learn
 
@@ -266,6 +266,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) - Open community-maintained Chinese-English dictionary data. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
 - [Chinese Idioms (chengyu) Dictionary](https://www.chinese-tools.com/chinese/chengyu/dictionary/) - Searchable chengyu dictionary with meanings. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
 - [Chinese Text Project Dictionary](https://ctext.org/dictionary.pl) - Classical Chinese character dictionary linked to pre-modern texts. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
+- [Chinese–English Cultivation, Xianxia and Wuxia Web Novel Glossary](https://github.com/novelsail/chinese-webnovel-glossary) - Open dataset (MIT) of 663 Chinese web novel terms from cultivation, xianxia and wuxia fiction, with characters, pinyin and a one-sentence English meaning, as JSON and CSV. <sub>*For learners* · Intermediate–Advanced · 简 · Global · Bilingual</sub>
 - [DeepL Chinese](https://www.deepl.com/translator) - High-quality machine translation supporting Chinese. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
 - [Dong Chinese](https://www.dong-chinese.com/) - Character dictionary with etymology and learning app. <sub>*For learners* · All levels · 简 · CN · Bilingual · Freemium</sub>
 - [Forvo Chinese](https://forvo.com/languages/zh/) - Native speaker pronunciations of Chinese words. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>

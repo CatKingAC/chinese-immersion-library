@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "01365b7f5f1a",
- "count": 773,
+ "data_version": "2e41b14e744b",
+ "count": 774,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -61,7 +61,7 @@
    "icon": "character.book.closed.fill",
    "web_icon": "book-a",
    "description": "Dictionaries, translators, stroke order and sentence tools.",
-   "count": 24,
+   "count": 25,
    "path": "categories/dictionary.json"
   },
   {
@@ -541,6 +541,7 @@
    "gamified",
    "gaming",
    "geography",
+   "glossary",
    "graded-reading",
    "grammar",
    "groups",
@@ -702,6 +703,7 @@
    "vlog",
    "vocabulary",
    "web-fiction",
+   "web-novels",
    "wechat",
    "weekly",
    "word-order",
@@ -712,6 +714,7 @@
    "writing",
    "wuxia",
    "xiangsheng",
+   "xianxia",
    "youth",
    "youth-culture",
    "yunnan",
