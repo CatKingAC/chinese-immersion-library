@@ -755,5 +755,32 @@
       "web"
     ],
     "login": "none"
+  },
+  {
+    "id": "ngraax",
+    "name": "Ngraax 雅言",
+    "url": "https://ngraax.org/",
+    "description": "Open-source (MIT) reconstruction of spoken Old Chinese of the Zhou period, with a Chinese-English dictionary of 5,426 characters and 36 annotated pre-Qin classics showing each character's reconstructed and Middle Chinese readings.",
+    "category": "dictionary",
+    "type": "website",
+    "tags": [
+      "old-chinese",
+      "classical-chinese",
+      "phonology",
+      "open-data"
+    ],
+    "level": [
+      "advanced"
+    ],
+    "for_learners": false,
+    "script": "both",
+    "region": "global",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none",
+    "notes": "One author's reconstruction, not a scholarly consensus; useful for classical Chinese and historical phonology rather than modern Mandarin."
   }
 ]
