@@ -633,5 +633,35 @@
       "web"
     ],
     "login": "none"
+  },
+  {
+    "id": "inkpaper",
+    "name": "Inkpaper",
+    "url": "https://inkpaper.app/",
+    "description": "Graded stories from first words to HSK 6 with read-along audio, tap-to-translate words, grammar notes for every sentence and spaced-repetition flashcards with Anki import and export.",
+    "category": "graded_reading",
+    "type": "app",
+    "tags": [
+      "hsk",
+      "stories",
+      "audio",
+      "spaced-repetition"
+    ],
+    "level": [
+      "beginner",
+      "intermediate"
+    ],
+    "for_learners": true,
+    "script": "both",
+    "region": "cn",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "login": "partial",
+    "notes": "Guest reading works without an account; sign in to sync progress."
   }
 ]
