@@ -8,8 +8,8 @@
   "web_icon": "book-a",
   "description": "Dictionaries, translators, stroke order and sentence tools."
  },
- "data_version": "2e41b14e744b",
- "count": 25,
+ "data_version": "4ad0cadb375c",
+ "count": 28,
  "resources": [
   {
    "id": "arch-chinese",
@@ -87,6 +87,34 @@
     "open-data"
    ],
    "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false
+  },
+  {
+   "id": "chinese-culture-glossary",
+   "name": "Chinese Culture Glossary",
+   "url": "https://chinesefortunetools.com/chinese-culture-glossary/",
+   "description": "Searchable glossary of 200+ Chinese culture terms (festivals, philosophy, mythology, zodiac, feng shui) with characters, pinyin and short English explanations of how each is used.",
+   "category": "dictionary",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "culture",
+    "festivals",
+    "glossary"
+   ],
+   "for_learners": false,
    "dialect": "mandarin",
    "platforms": [
     "web"
@@ -372,6 +400,62 @@
    ],
    "login": "none",
    "recommended": false
+  },
+  {
+   "id": "hanziorder",
+   "name": "HanziOrder",
+   "url": "https://hanziorder.com/",
+   "description": "Stroke-order animations and guided tracing with pinyin and English meanings, plus printable handwriting worksheets. Lessons cover 81 starter characters; stroke-order search covers about 9,500.",
+   "category": "dictionary",
+   "type": "website",
+   "level": [
+    "beginner"
+   ],
+   "script": "both",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "handwriting",
+    "stroke-order",
+    "worksheets"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false
+  },
+  {
+   "id": "livebridge",
+   "name": "LiveBridge",
+   "url": "https://play.google.com/store/apps/details?id=local.livebridge.free",
+   "description": "Android app that shows recognized Mandarin speech and a translation over videos and livestreams in other apps, so you can check a phrase or name you just heard.",
+   "category": "dictionary",
+   "type": "app",
+   "level": [
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "freemium",
+   "tags": [
+    "captions",
+    "listening",
+    "translation"
+   ],
+   "for_learners": false,
+   "dialect": "mandarin",
+   "platforms": [
+    "android"
+   ],
+   "login": "none",
+   "recommended": false,
+   "notes": "Android 11+ and internet required. Captions can lag or contain recognition errors. Free with rewarded ads and optional in-app purchases."
   },
   {
    "id": "mdbg-chinese-dictionary",

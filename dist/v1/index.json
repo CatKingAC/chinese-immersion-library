@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "2e41b14e744b",
- "count": 774,
+ "data_version": "4ad0cadb375c",
+ "count": 781,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -39,7 +39,7 @@
    "icon": "book.pages",
    "web_icon": "book-open",
    "description": "Graded readers, levelled news and stories for learners.",
-   "count": 23,
+   "count": 25,
    "path": "categories/graded_reading.json"
   },
   {
@@ -61,7 +61,7 @@
    "icon": "character.book.closed.fill",
    "web_icon": "book-a",
    "description": "Dictionaries, translators, stroke order and sentence tools.",
-   "count": 25,
+   "count": 28,
    "path": "categories/dictionary.json"
   },
   {
@@ -83,7 +83,7 @@
    "icon": "checkmark.seal.fill",
    "web_icon": "badge-check",
    "description": "Official exam sites, mock tests and level lists.",
-   "count": 13,
+   "count": 15,
    "path": "categories/exam.json"
   },
   {
@@ -397,6 +397,7 @@
  ],
  "facets": {
   "types": [
+   "app",
    "bilibili",
    "podcast",
    "website",
@@ -469,6 +470,7 @@
    "cameras",
    "cantonese",
    "cantopop",
+   "captions",
    "career",
    "careers",
    "cc-cedict",
@@ -527,6 +529,7 @@
    "expressions",
    "fables",
    "family",
+   "festivals",
    "film",
    "finance",
    "fitness",
@@ -687,8 +690,10 @@
    "tech",
    "thinking",
    "tocfl",
+   "tones",
    "tool",
    "transcripts",
+   "translation",
    "translations",
    "translator",
    "travel",

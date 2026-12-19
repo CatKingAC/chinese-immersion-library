@@ -1,6 +1,6 @@
 {
- "data_version": "2e41b14e744b",
- "count": 774,
+ "data_version": "4ad0cadb375c",
+ "count": 781,
  "resources": [
   {
    "id": "acquire-mandarin",
@@ -4512,6 +4512,38 @@
    "recommended": false
   },
   {
+   "id": "inkpaper",
+   "name": "Inkpaper",
+   "url": "https://inkpaper.app/",
+   "description": "Graded stories from first words to HSK 6 with read-along audio, tap-to-translate words, grammar notes for every sentence and spaced-repetition flashcards with Anki import and export.",
+   "category": "graded_reading",
+   "type": "app",
+   "level": [
+    "beginner",
+    "intermediate"
+   ],
+   "script": "both",
+   "region": "cn",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "audio",
+    "hsk",
+    "spaced-repetition",
+    "stories"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "login": "partial",
+   "recommended": false,
+   "notes": "Guest reading works without an account; sign in to sync progress."
+  },
+  {
    "id": "lets-read-asia",
    "name": "Let's Read Asia",
    "url": "https://www.letsreadasia.org/",
@@ -4828,6 +4860,35 @@
    ],
    "login": "partial",
    "recommended": false
+  },
+  {
+   "id": "writempo",
+   "name": "Writempo",
+   "url": "https://writempo.com/",
+   "description": "Original graded Mandarin readings with pinyin, English and vocabulary, each followed by writing practice on the same topic, plus free HSK writing exercises with worked answers.",
+   "category": "graded_reading",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "freemium",
+   "tags": [
+    "hsk",
+    "reader",
+    "writing"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "partial",
+   "recommended": false,
+   "notes": "Readings and guest drafting work without an account; saving and AI feedback need one, with monthly limits on the free tier."
   },
   {
    "id": "chinese-boost",
@@ -5577,6 +5638,34 @@
    "recommended": false
   },
   {
+   "id": "chinese-culture-glossary",
+   "name": "Chinese Culture Glossary",
+   "url": "https://chinesefortunetools.com/chinese-culture-glossary/",
+   "description": "Searchable glossary of 200+ Chinese culture terms (festivals, philosophy, mythology, zodiac, feng shui) with characters, pinyin and short English explanations of how each is used.",
+   "category": "dictionary",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "culture",
+    "festivals",
+    "glossary"
+   ],
+   "for_learners": false,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false
+  },
+  {
    "id": "chinese-idioms-dictionary",
    "name": "Chinese Idioms (chengyu) Dictionary",
    "url": "https://www.chinese-tools.com/chinese/chengyu/dictionary/",
@@ -5854,6 +5943,62 @@
    ],
    "login": "none",
    "recommended": false
+  },
+  {
+   "id": "hanziorder",
+   "name": "HanziOrder",
+   "url": "https://hanziorder.com/",
+   "description": "Stroke-order animations and guided tracing with pinyin and English meanings, plus printable handwriting worksheets. Lessons cover 81 starter characters; stroke-order search covers about 9,500.",
+   "category": "dictionary",
+   "type": "website",
+   "level": [
+    "beginner"
+   ],
+   "script": "both",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "handwriting",
+    "stroke-order",
+    "worksheets"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false
+  },
+  {
+   "id": "livebridge",
+   "name": "LiveBridge",
+   "url": "https://play.google.com/store/apps/details?id=local.livebridge.free",
+   "description": "Android app that shows recognized Mandarin speech and a translation over videos and livestreams in other apps, so you can check a phrase or name you just heard.",
+   "category": "dictionary",
+   "type": "app",
+   "level": [
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "freemium",
+   "tags": [
+    "captions",
+    "listening",
+    "translation"
+   ],
+   "for_learners": false,
+   "dialect": "mandarin",
+   "platforms": [
+    "android"
+   ],
+   "login": "none",
+   "recommended": false,
+   "notes": "Android 11+ and internet required. Captions can lag or contain recognition errors. Free with rewarded ads and optional in-app purchases."
   },
   {
    "id": "mdbg-chinese-dictionary",
@@ -6812,6 +6957,37 @@
    "recommended": true
   },
   {
+   "id": "hsk-exam-guide-tone-practice",
+   "name": "HSK Exam Guide: Tone Practice",
+   "url": "https://hsktestguide.com/tone-gate/",
+   "description": "Free Mandarin tone practice with 120 short prompts from single syllables to sentences, model audio, target pitch contours and live microphone feedback on your tones.",
+   "category": "exam",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "hsk",
+    "pronunciation",
+    "speaking",
+    "tones"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false,
+   "notes": "HSK level tags are the site's own groupings, not official HSK content. Needs microphone access."
+  },
+  {
    "id": "hsk-lord",
    "name": "HSK Lord",
    "url": "https://hsklord.com/",
@@ -6960,6 +7136,36 @@
    ],
    "login": "partial",
    "recommended": false
+  },
+  {
+   "id": "hskbase",
+   "name": "HSKBase",
+   "url": "https://hskbase.com/",
+   "description": "HSK 2.0 and HSK 3.0 practice tests, vocabulary and grammar by level, including free written and speaking samples where you hear the prompts, record answers and play them back.",
+   "category": "exam",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "freemium",
+   "tags": [
+    "hsk",
+    "mock-tests",
+    "speaking"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "partial",
+   "recommended": false,
+   "notes": "Free samples open without sign-in; the full mock test library needs a Pro plan."
   },
   {
    "id": "kaomate-hsk-3-examples",

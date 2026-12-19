@@ -8,8 +8,8 @@
   "web_icon": "badge-check",
   "description": "Official exam sites, mock tests and level lists."
  },
- "data_version": "2e41b14e744b",
- "count": 13,
+ "data_version": "4ad0cadb375c",
+ "count": 15,
  "resources": [
   {
    "id": "allset-learning-hsk-grammar",
@@ -122,6 +122,37 @@
    ],
    "login": "none",
    "recommended": true
+  },
+  {
+   "id": "hsk-exam-guide-tone-practice",
+   "name": "HSK Exam Guide: Tone Practice",
+   "url": "https://hsktestguide.com/tone-gate/",
+   "description": "Free Mandarin tone practice with 120 short prompts from single syllables to sentences, model audio, target pitch contours and live microphone feedback on your tones.",
+   "category": "exam",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "hsk",
+    "pronunciation",
+    "speaking",
+    "tones"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false,
+   "notes": "HSK level tags are the site's own groupings, not official HSK content. Needs microphone access."
   },
   {
    "id": "hsk-lord",
@@ -272,6 +303,36 @@
    ],
    "login": "partial",
    "recommended": false
+  },
+  {
+   "id": "hskbase",
+   "name": "HSKBase",
+   "url": "https://hskbase.com/",
+   "description": "HSK 2.0 and HSK 3.0 practice tests, vocabulary and grammar by level, including free written and speaking samples where you hear the prompts, record answers and play them back.",
+   "category": "exam",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "freemium",
+   "tags": [
+    "hsk",
+    "mock-tests",
+    "speaking"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "partial",
+   "recommended": false,
+   "notes": "Free samples open without sign-in; the full mock test library needs a Pro plan."
   },
   {
    "id": "kaomate-hsk-3-examples",

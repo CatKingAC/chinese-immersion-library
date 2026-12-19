@@ -8,8 +8,8 @@
   "web_icon": "book-open",
   "description": "Graded readers, levelled news and stories for learners."
  },
- "data_version": "2e41b14e744b",
- "count": 23,
+ "data_version": "4ad0cadb375c",
+ "count": 25,
  "resources": [
   {
    "id": "bloom-library",
@@ -347,6 +347,38 @@
    "recommended": false
   },
   {
+   "id": "inkpaper",
+   "name": "Inkpaper",
+   "url": "https://inkpaper.app/",
+   "description": "Graded stories from first words to HSK 6 with read-along audio, tap-to-translate words, grammar notes for every sentence and spaced-repetition flashcards with Anki import and export.",
+   "category": "graded_reading",
+   "type": "app",
+   "level": [
+    "beginner",
+    "intermediate"
+   ],
+   "script": "both",
+   "region": "cn",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "audio",
+    "hsk",
+    "spaced-repetition",
+    "stories"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "login": "partial",
+   "recommended": false,
+   "notes": "Guest reading works without an account; sign in to sync progress."
+  },
+  {
    "id": "lets-read-asia",
    "name": "Let's Read Asia",
    "url": "https://www.letsreadasia.org/",
@@ -663,6 +695,35 @@
    ],
    "login": "partial",
    "recommended": false
+  },
+  {
+   "id": "writempo",
+   "name": "Writempo",
+   "url": "https://writempo.com/",
+   "description": "Original graded Mandarin readings with pinyin, English and vocabulary, each followed by writing practice on the same topic, plus free HSK writing exercises with worked answers.",
+   "category": "graded_reading",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "freemium",
+   "tags": [
+    "hsk",
+    "reader",
+    "writing"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "partial",
+   "recommended": false,
+   "notes": "Readings and guest drafting work without an account; saving and AI feedback need one, with monthly limits on the free tier."
   }
  ]
 }
