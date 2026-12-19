@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "4ad0cadb375c",
- "count": 781,
+ "data_version": "f7bc4d550a11",
+ "count": 782,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -61,7 +61,7 @@
    "icon": "character.book.closed.fill",
    "web_icon": "book-a",
    "description": "Dictionaries, translators, stroke order and sentence tools.",
-   "count": 28,
+   "count": 29,
    "path": "categories/dictionary.json"
   },
   {
@@ -481,6 +481,7 @@
    "cinematic",
    "classic",
    "classical",
+   "classical-chinese",
    "classics",
    "comedy",
    "commentary",
@@ -614,12 +615,14 @@
    "nutrition",
    "ocr",
    "official",
+   "old-chinese",
    "open",
    "open-data",
    "open-source",
    "original",
    "outdoor",
    "philosophy",
+   "phonology",
    "phrases",
    "physics",
    "picture-books",
