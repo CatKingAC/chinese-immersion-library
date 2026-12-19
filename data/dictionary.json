@@ -677,5 +677,31 @@
       "web"
     ],
     "login": "none"
+  },
+  {
+    "id": "chinese-culture-glossary",
+    "name": "Chinese Culture Glossary",
+    "url": "https://chinesefortunetools.com/chinese-culture-glossary/",
+    "description": "Searchable glossary of 200+ Chinese culture terms (festivals, philosophy, mythology, zodiac, feng shui) with characters, pinyin and short English explanations of how each is used.",
+    "category": "dictionary",
+    "type": "website",
+    "tags": [
+      "glossary",
+      "culture",
+      "festivals"
+    ],
+    "level": [
+      "beginner",
+      "intermediate"
+    ],
+    "for_learners": false,
+    "script": "simplified",
+    "region": "global",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none"
   }
 ]
