@@ -663,5 +663,32 @@
     ],
     "login": "partial",
     "notes": "Guest reading works without an account; sign in to sync progress."
+  },
+  {
+    "id": "writempo",
+    "name": "Writempo",
+    "url": "https://writempo.com/",
+    "description": "Original graded Mandarin readings with pinyin, English and vocabulary, each followed by writing practice on the same topic, plus free HSK writing exercises with worked answers.",
+    "category": "graded_reading",
+    "type": "website",
+    "tags": [
+      "hsk",
+      "writing",
+      "reader"
+    ],
+    "level": [
+      "beginner",
+      "intermediate"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "language": "zh+en",
+    "pricing": "freemium",
+    "platforms": [
+      "web"
+    ],
+    "login": "partial",
+    "notes": "Readings and guest drafting work without an account; saving and AI feedback need one, with monthly limits on the free tier."
   }
 ]
