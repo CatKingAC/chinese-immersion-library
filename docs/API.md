@@ -147,7 +147,7 @@ dist/v1/                   generated JSON API: do not edit by hand
 
 ## Contributing
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md). CI runs `build.py --check` on every push and pull request (fails on invalid data or stale generated files), then deploys `dist/` to GitHub Pages. A weekly workflow runs `check_links.py` and uploads a report.
+See [CONTRIBUTING.md](../CONTRIBUTING.md). Pull requests only change `data/`; CI runs `build.py --validate` on them. On every push to `main`, CI enriches new entries, regenerates `README.md` and `dist/`, commits them, then deploys `dist/` to GitHub Pages. A weekly workflow runs `check_links.py` and uploads a report.
 
 ## How the list was built
 

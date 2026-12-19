@@ -1,5 +1,9 @@
 name: Build and publish
 
+# Contributors only edit data/*.json. Pull requests are validated; after a
+# merge, this workflow enriches new entries, regenerates README.md and dist/,
+# commits them to main as github-actions[bot], and deploys GitHub Pages.
+
 on:
   push:
     branches: [main]
@@ -8,32 +12,68 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
 
 jobs:
-  build:
+  validate:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate data and check dist/ is up to date
-        run: python3 scripts/build.py --check
+      - name: Validate data
+        run: python3 scripts/build.py --validate
+
+  build:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    # One run at a time on main, so two regenerate commits never race.
+    concurrency:
+      group: build-main
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The branch tip, not the triggering commit: a queued run then
+          # builds everything merged so far.
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate data
+        run: python3 scripts/build.py --validate
+      - name: Enrich new entries
+        # Network lookups can fail; the build still goes on without them.
+        run: python3 scripts/enrich.py --new || echo "::warning::enrich.py failed; continuing without enrichment"
+      - name: Regenerate README.md and dist/
+        run: python3 scripts/build.py
+      - name: Commit generated files
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Generated files already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Regenerate generated files"
+          git push origin HEAD:main
       - uses: actions/upload-pages-artifact@v3
-        if: github.event_name != 'pull_request'
         with:
           path: dist
 
   deploy:
-    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: true
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

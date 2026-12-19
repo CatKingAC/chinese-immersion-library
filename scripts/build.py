@@ -2,8 +2,9 @@
 """Validate data/*.json and build the published JSON API into dist/.
 
 Usage:
-    python3 scripts/build.py           # validate + write dist/
-    python3 scripts/build.py --check   # validate only, fail if dist/ or README.md is stale
+    python3 scripts/build.py              # validate + write dist/ and README.md
+    python3 scripts/build.py --validate   # validate data/ only, write nothing (pull request CI)
+    python3 scripts/build.py --check      # validate, and fail if dist/ or README.md is stale
 
 Also regenerates the resource list inside README.md and the GitHub Pages
 site at dist/index.html (see scripts/render.py).
@@ -12,6 +13,7 @@ No third-party dependencies.
 """
 import hashlib
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -100,13 +102,33 @@ def normalize(entry):
     return {k: entry[k] for k in KEY_ORDER if k in entry}
 
 
+def report(errors):
+    """Print errors; inside GitHub Actions also emit annotations so they show on the pull request."""
+    print("\n".join(errors), file=sys.stderr)
+    print(f"\n{len(errors)} error(s)", file=sys.stderr)
+    if os.environ.get("GITHUB_ACTIONS"):
+        for e in errors:
+            m = re.match(r"(?P<file>[\w.-]+\.json)(?::(?P<line>\d+))?", e)
+            loc = f"file=data/{m['file']}" + (f",line={m['line']}" if m and m["line"] else "") if m else ""
+            print(f"::error {loc}::{e}")
+
+
 def main():
     check_only = "--check" in sys.argv
+    validate_only = "--validate" in sys.argv
     cats, cat_map = load_categories()
     errors, resources, seen_ids, seen_urls = [], [], {}, {}
 
     for path in sorted(DATA.glob("*.json")):
-        items = json.loads(path.read_text(encoding="utf-8"))
+        try:
+            items = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            errors.append(f"{path.name}:{e.lineno}:{e.colno}: invalid JSON: {e.msg} "
+                          "(check for a missing or extra comma, bracket or quote near this line)")
+            continue
+        if not isinstance(items, list):
+            errors.append(f"{path.name}: must be a JSON list of resources")
+            continue
         if path.stem not in cat_map:
             errors.append(f"{path.name}: file name must match a category id")
         for i, e in enumerate(items):
@@ -124,8 +146,7 @@ def main():
             resources.append(normalize(dict(e)))
 
     if errors:
-        print("\n".join(errors), file=sys.stderr)
-        print(f"\n{len(errors)} error(s)", file=sys.stderr)
+        report(errors)
         sys.exit(1)
 
     order = {c["id"]: i for i, c in enumerate(cats)}
@@ -186,6 +207,10 @@ def main():
     readme = ROOT / "README.md"
     current = readme.read_text(encoding="utf-8") if readme.exists() else ""
     files["README.md"] = render.splice_readme(current, render.render_markdown(cats, by_cat))
+
+    if validate_only:
+        print(f"OK: {len(resources)} resources valid")
+        return
 
     if check_only:
         stale = [rel for rel, body in files.items() if not (ROOT / rel).exists() or (ROOT / rel).read_text(encoding="utf-8") != body]

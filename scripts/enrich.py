@@ -6,11 +6,14 @@
   bilibili -> image, feed (RSSHub route; self-host RSSHub for production use)
   website  -> feed (RSS/Atom advertised in the page head, verified to parse)
 
-Only fills missing fields unless --force is given. Entries that cannot be
-resolved are listed at the end so they can be fixed or removed by hand.
+Only fills missing fields unless --force is given. With --new, only entries
+not yet in the published dist/v1/all.json are processed: that is what CI runs
+after a merge, so a new entry is enriched without touching existing ones.
+Entries that cannot be resolved are listed at the end so they can be fixed or
+removed by hand.
 
 Usage:
-    python3 scripts/enrich.py [--force] [--only youtube|podcast|bilibili|website]
+    python3 scripts/enrich.py [--new] [--force] [--only youtube|podcast|bilibili|website]
 
 Uses curl (preinstalled on macOS and GitHub runners) so it works without
 Python certificate setup.
@@ -120,6 +123,11 @@ def main():
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
     files = {p: json.loads(p.read_text(encoding="utf-8")) for p in sorted(DATA.glob("*.json"))}
     entries = [e for items in files.values() for e in items]
+    if "--new" in sys.argv:
+        published = ROOT / "dist" / "v1" / "all.json"
+        known = {r["id"] for r in json.loads(published.read_text(encoding="utf-8"))["resources"]} if published.exists() else set()
+        entries = [e for e in entries if e["id"] not in known]
+        print(f"{len(entries)} new entr{'y' if len(entries) == 1 else 'ies'}: {', '.join(e['id'] for e in entries) or '-'}")
 
     def todo(kind):
         return [e for e in entries if e["type"] == kind and (force or "feed" not in e) and only in (None, kind)]

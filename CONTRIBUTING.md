@@ -10,20 +10,21 @@ Thanks for helping other learners find good Chinese content. Anyone can contribu
 
 ### 2. Add it yourself (pull request)
 
-1. Fork the repo and open the file for the right category in [`data/`](data/), for example `data/food.json`. The category ids are listed in [`categories.json`](categories.json).
-2. Add an entry to the end of the list (see the [examples](#examples) below).
-3. Run the scripts (Python 3.9 or newer; no packages needed):
+You only change **one file**: the `data/<category>.json` for your resource. You can do it all in the GitHub web editor.
 
-   ```sh
-   python3 scripts/enrich.py   # fills in feed, image and channel/podcast ids
-   python3 scripts/build.py    # validates, then regenerates README.md, the website and the JSON
-   ```
+1. Open the file for the right category in [`data/`](data/), for example `data/food.json`, and click the pencil icon to edit it (GitHub forks the repo for you). The category ids are listed in [`categories.json`](categories.json).
+2. Add an entry to the end of the list (see the [examples](#examples) below). Mind the comma after the previous entry's closing `}`.
+3. Open a pull request. A check validates your entry within a minute; if it fails, open the check's details to see the file, line and problem.
 
-4. Commit everything that changed (`data/`, `README.md` and `dist/`) and open a pull request.
+That's it. After the pull request is merged, CI fills in feeds, images and channel ids, regenerates `README.md`, the website and the JSON API, and commits them.
 
-If you can't run the scripts, open the pull request anyway with only your `data/` change, and a maintainer will run them.
+> **Don't edit the list in `README.md` or anything in `dist/`.** They are generated from `data/`. Leave them out of your pull request even if you ran the scripts locally, so it doesn't conflict with other pull requests.
 
-> **Don't edit the list in `README.md` or anything in `dist/` by hand.** They are generated from `data/`, and CI fails when they are out of sync.
+To check your entry locally (optional, Python 3.9 or newer, no packages needed):
+
+```sh
+python3 scripts/build.py --validate
+```
 
 ## What belongs here
 
@@ -145,10 +146,12 @@ Open an issue first. A new category needs an entry in `categories.json` (`id`, `
 
 ## Checks
 
-On every pull request, CI runs `python3 scripts/build.py --check`, which fails on:
+On every pull request, CI runs `python3 scripts/build.py --validate`, which fails on:
 
+- invalid JSON (with the line number)
 - missing or invalid fields, unknown categories, or duplicate ids
 - the same URL twice in one category
-- `README.md`, `dist/index.html` or `dist/v1/` not regenerated after a data change
+
+After a merge to `main`, CI runs `scripts/enrich.py --new` (only entries not yet published), then `scripts/build.py`, commits `data/`, `README.md` and `dist/` as `github-actions[bot]`, and deploys the website. `python3 scripts/build.py --check` still verifies locally that the generated files are up to date.
 
 `python3 scripts/check_links.py` checks every link. It is also run weekly. Many mainland Chinese sites block bots or time out from outside China. Those show as `blocked` or `unreachable` and are not treated as broken.
